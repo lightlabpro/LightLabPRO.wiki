@@ -9,7 +9,7 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 # Table of Contents
 
 ### Initial Setup
-* [Downloading Light Lab PRO](https://github.com/lightlabpro/LightLabPRO/wiki/Downloading-Light-Lab-PRO)
+* [Downloading Light Lab PRO](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup)
 * Setting up the tool
 * Troubleshooting
 

@@ -1,0 +1,1 @@
+After you've purchased Light Lab PRO on the Unity Asset Store, open a new project and locate the asset under Package Manager in the My Assets section. 

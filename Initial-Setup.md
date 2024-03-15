@@ -1,5 +1,3 @@
-# Initial Setup
-
 ## Purchasing the tool
 
 * Go to the Unity Asset Store and search for Light Lab PRO.

@@ -11,7 +11,7 @@
 
 
 ## Light Operations 
-* **Sorting Lights: **Utilize the dropdown option at the top to sort lights based on your preferences: Alphabetical, Type, Both.
+* **Sorting Lights:** Utilize the dropdown option at the top to sort lights based on your preferences: Alphabetical, Type, Both.
 
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/437010ed-a4f0-4131-9d0f-0fb273a34e7e)
 

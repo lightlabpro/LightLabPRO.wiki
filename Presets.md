@@ -1,4 +1,3 @@
-## Light Settings 
 * **Applying Presets:** Select the desired preset from the dropdown menu and click the "Apply Preset" button.
 
 * **Removing Presets:** To remove a preset, simply click the "Remove Preset" button.

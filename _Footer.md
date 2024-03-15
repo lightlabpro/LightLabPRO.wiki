@@ -1,1 +1,1 @@
-[Light Lab PRO Official Website](lightlabpro.com)
+[Light Lab PRO Official Website](https://www.lightlabpro.com/Home)

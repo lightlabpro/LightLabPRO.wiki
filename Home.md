@@ -18,8 +18,6 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 
 ### Getting Started
 * User Interface Overview
-* Light List
-* Light Details
 * Light Operations
 * Light Settings
 

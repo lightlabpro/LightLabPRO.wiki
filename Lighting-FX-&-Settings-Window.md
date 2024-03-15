@@ -5,14 +5,14 @@
 
 * **Light List:** A comprehensive list displaying all lights in the scene. Options include selecting/deselecting all lights, and individual selection via a checkbox.
 
-* **Light Details:** Each light entry displays the light name, mode, type, a focus button to center the view on the light, and an enable/disable toggle.
+* **Light Details:** Each light entry displays the light name, mode, type, a focus button to center the view on the light, and an enable/disable toggle. 
 
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/84c10dcc-1754-47f9-8e91-b83d8f504fd7)
 
 
 ## Light Operations 
 * **Sorting Lights:** Utilize the dropdown option at the top to sort lights based on your preferences: Alphabetical, Type, Both.
-
+ 
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/437010ed-a4f0-4131-9d0f-0fb273a34e7e)
 
 

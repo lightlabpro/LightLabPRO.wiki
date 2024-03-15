@@ -16,15 +16,37 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 ## Lighting FX & Settings Window
 
 ### Getting Started
+* User Interface Overview
+* Light List
+* Light Details
+* Light Operations
+* Light Settings
 
 ### Light Groups
+* Using Light Groups
 
 ### Presets
+* Directional Light Presets
+* Point Light Presets
+* Spot Light Presets
 
 ### Effects
+* Gradual Effect
+* Strobe Effect
+* Gradual Strobe Effect
+* Step Sequencer
+* Sound Reactor
 
 ### Color Switcher
+* Using the Color Switcher effect
 
 ### Sound Effects
+* Using Sound Effects
 
 ### Basic Settings
+* Color
+* Intensity
+* Light Type
+* Range
+* Shadow Type
+* Material Changer

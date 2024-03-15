@@ -12,6 +12,7 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 * [Downloading Light Lab PRO](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup)
 * [Setting up the tool](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup)
 * [Troubleshooting](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup)
+* [Known Bugs](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup)
 
 ## Lighting FX & Settings Window
 

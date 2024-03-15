@@ -22,7 +22,7 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 * [Light Settings](https://github.com/lightlabpro/LightLabPRO/wiki/Lighting-FX-&-Settings-Window#light-settings)
 
 ### Light Groups
-* Using Light Groups
+* [Using Light Groups](https://github.com/lightlabpro/LightLabPRO/wiki/Lighting-FX-&-Settings-Window#user-interface-overview)
 
 ### Presets
 * Directional Light Presets

@@ -12,12 +12,17 @@
 
 ## Light Operations 
 * **Sorting Lights: **Utilize the dropdown option at the top to sort lights based on your preferences: Alphabetical, Type, Both.
+![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/437010ed-a4f0-4131-9d0f-0fb273a34e7e)
+
 
 * **Selecting Individual Lights:** Click on the light name within the tool to select a specific light.
 
 * **Editing lights:** Click/Toggle on the checkbox on the left, next to “Check to edit’, to enable the light editing options. 
+![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/3066b5a8-c030-463d-84d7-1fe4774a5521)
+
 
 * **Enabling/Disabling Lights:** Use the toggle button beside each light to enable or disable it.
+![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/c36cabc1-d426-4aa1-a0ad-f0f2fb8ab443)
 
 
 

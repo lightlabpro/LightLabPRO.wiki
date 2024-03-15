@@ -8,6 +8,9 @@ Light Lab PRO is a tool for managing lights in your Unity projects. With this to
 # Table of Contents
 
 ### Initial Setup
+* Downloading Light Lab PRO
+* Setting up the tool
+* Troubleshooting
 
 ## Lighting FX & Settings Window
 

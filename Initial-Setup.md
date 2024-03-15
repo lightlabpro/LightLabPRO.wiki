@@ -8,9 +8,13 @@
 * Confirm payment.
 
 
-## Downloading Light Lab PRO
+## Installation & Setup
 
-After you've purchased Light Lab PRO on the Unity Asset Store, open a new project and locate the asset under Package Manager in the My Assets section in your Unity Editor and follow the on-screen instructions to install Light Lab PRO in your Unity project.
+* Go to Package Manager in your Unity Editor and follow the on-screen instructions to install Light Lab PRO in your Unity project.
+* Locate the folder under Assets/LightLabPRO
+* Select which tool to use under Window/Light Lab PRO/
+* After you have selected the tool, it will automatically load all available lights in your current scene. 
+* The tool will also generate a Scriptable Object to manage groups between scenes.
 
-## Setting up the tool
+
 

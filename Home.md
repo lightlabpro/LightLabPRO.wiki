@@ -44,3 +44,16 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 
 ### Basic Settings
 * [Adjusting Basic Settings](https://github.com/lightlabpro/LightLabPRO/wiki/Basic-Settings)
+
+## Light Animation Window
+
+### Rotator Mode
+
+### Firefly Mode
+
+## Day & Night Cycle Window
+
+### Angle Configuration
+### Intensity Configuration
+### Color Configuration
+### Time of Day

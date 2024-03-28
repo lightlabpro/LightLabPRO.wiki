@@ -45,6 +45,3 @@ Setup Day & Night Cycle
 * Speed Multiplier
 
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/c274a330-1f62-469f-90eb-c48127badee8)
-
-
-![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/7298e55c-3338-4288-b873-9dbd34431055)

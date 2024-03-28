@@ -1,4 +1,5 @@
 Modify the color, intensity, light type, range, and shadow type of the selected light.
+* Rename Light: You can change the light name from this window
 * Color: change the light’s color using the color selector
 * Intensity: Set light intensity by entering value manually or sliding by hovering over the intensity label
 * Light Type: Choose between directional, spot, point, area, rectangle, disc.

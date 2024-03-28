@@ -1,7 +1,7 @@
 Setup Day & Night Cycle
 
 * Light GameObject
-* DayNighCycleConfig
+* DayNightCycleConfig
 * Create Light
 * Create Skybox
 * Create Config

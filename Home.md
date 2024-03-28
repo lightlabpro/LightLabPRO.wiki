@@ -47,13 +47,13 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 
 ## Light Animation Window
 
-### [Rotator Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#rotator-mode)
+* [Rotator Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#rotator-mode)
 
-### [Firefly Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#firefly-mode)
+* [Firefly Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#firefly-mode)
 
 ## Day & Night Cycle Window
 
-### [Angle Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#angle-configuration)
-### [Intensity Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#intensity-configuration)
-### [Color Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#color-configuration)
-### [Time of Day](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#time-of-day)
+* [Angle Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#angle-configuration)
+* [Intensity Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#intensity-configuration)
+* [Color Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#color-configuration)
+* [Time of Day](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#time-of-day)

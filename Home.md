@@ -53,7 +53,7 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 
 ## Day & Night Cycle Window
 
-### Angle Configuration
-### Intensity Configuration
-### Color Configuration
-### Time of Day
+### [Angle Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#angle-configuration)
+### [Intensity Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#intensity-configuration)
+### [Color Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#color-configuration)
+### [Time of Day](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#time-of-day)

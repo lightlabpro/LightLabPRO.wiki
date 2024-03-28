@@ -42,6 +42,6 @@ Setup Day & Night Cycle
 * Hour: Sets starting hour
 * Minutes: Sets starting minute
 * Seconds: Sets starting second
-* Speed Multiplier: Sets the speed of the Day & Night cycle (I USE 60). 
+* Speed Multiplier: Sets the speed of the Day & Night cycle (__I USE 60__). 
 
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/c274a330-1f62-469f-90eb-c48127badee8)

@@ -9,4 +9,7 @@ Modify the color, intensity, light type, range, and shadow type of the selected 
 Reverting to Default 
 * Click the "Revert to Default" button to reset the selected light to its default settings as if it was freshly created.
 
+Backup Light
+* Create a backup of your light so you don't lose any settings if you make a mistake during editing.
+
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/fdf53ea6-d2aa-4311-994d-1bb1b4b3804a)

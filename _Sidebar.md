@@ -1,0 +1,56 @@
+Initial Setup
+
+    [Purchasing the tool](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#purchasing-the-tool)
+    [Installation & Setup](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#installation--setup)
+    [Troubleshooting](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#troubleshooting)
+    [Known Bugs](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#known-bugs)
+
+Lighting FX & Settings Window
+Getting Started
+
+    [User Interface Overview](https://github.com/lightlabpro/LightLabPRO/wiki/Lighting-FX-&-Settings-Window#user-interface-overview)
+    [Light Operations](https://github.com/lightlabpro/LightLabPRO/wiki/Lighting-FX-&-Settings-Window#light-operations)
+    [Light Settings](https://github.com/lightlabpro/LightLabPRO/wiki/Lighting-FX-&-Settings-Window#light-settings)
+
+Light Groups
+
+    [Using Light Groups](https://github.com/lightlabpro/LightLabPRO/wiki/Lighting-FX-&-Settings-Window#user-interface-overview)
+
+Presets
+
+    [Directional Light Presets](https://github.com/lightlabpro/LightLabPRO/wiki/Presets)
+    [Point Light Presets](https://github.com/lightlabpro/LightLabPRO/wiki/Presets)
+    [Spot Light Presets](https://github.com/lightlabpro/LightLabPRO/wiki/Presets)
+
+Effects
+
+    [Gradual Effect](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#gradual-effect)
+    [Strobe Effect](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#strobe-effect)
+    [Gradual Strobe Effect](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#gradual--strobe-effect)
+    [Step Sequencer](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#step-sequencer)
+    [Sound Reactor](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#sound-reactor)
+
+Color Switcher
+
+    [Using Color Switcher](https://github.com/lightlabpro/LightLabPRO/wiki/Color-Switcher)
+
+Sound Effects
+
+    [Using Sound Effects](https://github.com/lightlabpro/LightLabPRO/wiki/Sound-Effects)
+
+Basic Settings
+
+    [Adjusting Basic Settings](https://github.com/lightlabpro/LightLabPRO/wiki/Basic-Settings)
+
+Light Animation Window
+
+    [Rotator Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#rotator-mode)
+
+    [Firefly Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#firefly-mode)
+
+Day & Night Cycle Window
+
+    [Angle Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#angle-configuration)
+    [Intensity Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#intensity-configuration)
+    [Color Configuration](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#color-configuration)
+    [Time of Day](https://github.com/lightlabpro/LightLabPRO/wiki/Day-&-Night-Cycle-Window#time-of-day)

@@ -22,3 +22,6 @@ Generate Motion Area: This will generate an area where your light will flutter i
 
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/37ff7d74-693d-4dd5-a1cf-46902857c287)
 
+![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/918d09b0-4b25-438c-9555-0b6ea566eb59)
+
+

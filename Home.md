@@ -30,22 +30,17 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 * [Spot Light Presets](https://github.com/lightlabpro/LightLabPRO/wiki/Presets)
 
 ### Effects
-* Gradual Effect
-* Strobe Effect
-* Gradual Strobe Effect
-* Step Sequencer
-* Sound Reactor
+* [Gradual Effect](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#gradual-effect)
+* [Strobe Effect](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#strobe-effect)
+* [Gradual Strobe Effect](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#gradual--strobe-effect)
+* [Step Sequencer](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#step-sequencer)
+* [Sound Reactor](https://github.com/lightlabpro/LightLabPRO/wiki/Effects#sound-reactor)
 
 ### Color Switcher
-* Using the Color Switcher effect
+* [Using Color Switcher](https://github.com/lightlabpro/LightLabPRO/wiki/Color-Switcher)
 
 ### Sound Effects
-* Using Sound Effects
+* [Using Sound Effects](https://github.com/lightlabpro/LightLabPRO/wiki/Sound-Effects)
 
 ### Basic Settings
-* Color
-* Intensity
-* Light Type
-* Range
-* Shadow Type
-* Material Changer
+* [Adjusting Basic Settings](https://github.com/lightlabpro/LightLabPRO/wiki/Basic-Settings)

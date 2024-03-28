@@ -47,9 +47,9 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 
 ## Light Animation Window
 
-### Rotator Mode
+### [Rotator Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#rotator-mode)
 
-### Firefly Mode
+### [Firefly Mode](https://github.com/lightlabpro/LightLabPRO/wiki/Light-Animation-Window#firefly-mode)
 
 ## Day & Night Cycle Window
 

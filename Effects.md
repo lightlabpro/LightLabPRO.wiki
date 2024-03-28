@@ -5,6 +5,7 @@ Adjust the minimum and maximum intensity and range values. The "Gradual Speed" s
 * Reverse: Decreases intensity from maximum to minimum continuously.
 * PingPong: Intensity goes from minimum to maximum, then back down to minimum continuously.
 * Random: Randomly changes intensity within the set range.
+
 ![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/f8b779fc-83de-4fb7-83a9-32a149ff2fe0)
 
 

@@ -24,4 +24,4 @@ Reverting to Default
 Backup Light
 * Create a backup of your light so you don't lose any settings if you make a mistake during editing.
 
-![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/85106d9d-3704-4bf7-bf16-3614ca32dd61)
+![image](https://github.com/lightlabpro/LightLabPRO/assets/163465250/5bd25eb7-bbeb-4678-bafd-b5f04c9615c8)

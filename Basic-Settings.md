@@ -10,6 +10,7 @@ Modify the color, intensity, light type, range, and shadow type of the selected 
 ## Material Changer
 Feature that adds dynamic update of the material Albedo or Emission depending on the light's current color. 
 * Target GameObject: Choose which gameobject to apply the effect.
+* Select Material: Choose which material to apply the effect. 
 * Instantiate Materials: Make a single material to affect or affect a material which other gameobjects might have.
 * Albedo Change: Light will affect the albedo.
 * Emission Change: Light will affect emission.

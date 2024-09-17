@@ -61,4 +61,4 @@ Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined
 
 ## Studio Lighting
 
-*
+* [Lighting Composition](https://github.com/lightlabpro/LightLabPRO/wiki/Studio-Lighting)

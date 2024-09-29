@@ -19,6 +19,11 @@ Cycle Speed: Sets the speed of the Day & Night cycle (adjust as needed).
 
 ![image](https://github.com/user-attachments/assets/c5bd25c9-3c60-481b-a05a-a8e332ab3da5)
 
+Sun Rotation Settings:
+Applies rotation on the Y axis to directional light
+
+![image](https://github.com/user-attachments/assets/c84b5900-843b-46fc-8e06-ec8a874b4e75)
+
 
 16. Intensity Settings
 Sunrise Intensity: Sets light intensity during sunrise

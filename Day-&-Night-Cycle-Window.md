@@ -1,4 +1,4 @@
-Day & Night Cycle 
+# Day & Night Cycle 
 
 Apply by creating an empty gameobject, then add the DayNightCycle.cs script to the empty gameobject. 
 

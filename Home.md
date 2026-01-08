@@ -3,7 +3,7 @@
 ![Untitled-2-LLP BANNER LOGO](https://github.com/lightlabpro/LightLabPRO/assets/163465250/27da4c84-cba9-4377-a956-33adf6178db8)
 
 
-Light Lab PRO is an intuitive tool engineered for Unity, providing a streamlined interface to manage and manipulate lighting settings efficiently.
+Light Lab PRO is a lighting tool created for Unity, providing a streamlined interface to manage and manipulate lighting settings efficiently.
 
 
 ***

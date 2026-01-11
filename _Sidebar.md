@@ -1,9 +1,13 @@
 Initial Setup
 
 [Purchasing the tool](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#purchasing-the-tool)
+
 [Installation & Setup](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#installation--setup)
+
 [Troubleshooting](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#troubleshooting)
+
 [Known Bugs](https://github.com/lightlabpro/LightLabPRO/wiki/Initial-Setup#known-bugs)
+
 
 Home
 

@@ -1,6 +1,5 @@
 # Light Lab PRO
 
-<img width="1680" height="1080" alt="WebLogoWhiteBG" src="https://github.com/user-attachments/assets/7b5a7869-27e9-4ab5-8b9e-e994e7ca71f0" />
 
 
 ![Untitled-2-LLP BANNER LOGO](https://github.com/user-attachments/assets/7b5a7869-27e9-4ab5-8b9e-e994e7ca71f0)

@@ -1,8 +1,6 @@
 # Light Lab PRO
 
 
-<img width="1080" height="1080" alt="Untitled-3-LLP square white" src="https://github.com/user-attachments/assets/7cda227f-5479-427c-b7e6-9b1c7c234d7b" />
-
 ![Untitled-2-LLP BANNER LOGO](https://github.com/user-attachments/assets/7b5a7869-27e9-4ab5-8b9e-e994e7ca71f0)
 
 

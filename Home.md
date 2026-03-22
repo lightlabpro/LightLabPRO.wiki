@@ -1,5 +1,4 @@
 Welcome to the LightLabPRO wiki!
 
 
-
-<img width="1680" height="1080" alt="WebLogoWhiteBG" src="https://github.com/user-attachments/assets/5de9ef15-f6b0-4a41-a4b7-0a1b6540ae3e" />
+<img width="1080" height="1080" alt="Untitled-3-LLP square white" src="https://github.com/user-attachments/assets/14475457-5c91-4c5f-9781-06ed75b4ff7e" />
